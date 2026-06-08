@@ -116,4 +116,6 @@ Chỉnh sửa `Properties/launchSettings.json` để thay đổi port mặc đ�
 Project này được phát triển cho mục đích học tập và nghiên cứu.
 
 **Lưu ý**: Đây là phiên bản phát triển. Một số tính năng có thể đang trong quá trình hoàn thiện.
+Sản phẩm của nhóm 5 dtu.
+
 
